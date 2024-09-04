@@ -4,7 +4,6 @@
 - 👨‍🎓 Estudante de análise e desenvolvimento de sistemas na Unicesumar
 - 🏢	Analista assistente
 - 🌱 JavaScript, CSS, HTML, Java
-- 😄 Pronomes: Ela/Dela
 - ⚡ Fato engraçado: Amo "ensinar" meus cachorrinhos coisas que estou aprendendo
 - 🎓Formada em técnica de enfermagem 
 
